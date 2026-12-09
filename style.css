@@ -1,0 +1,322 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  color: #f5f0e9;
+  background: #080808;
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  min-height: 100svh;
+  margin: 0;
+  background:
+    radial-gradient(ellipse at 18% 18%, rgba(255, 190, 0, 0.1), transparent 34%),
+    radial-gradient(ellipse at 83% 20%, rgba(255, 31, 51, 0.1), transparent 35%),
+    #080808;
+}
+
+.page {
+  min-height: 100vh;
+  min-height: 100svh;
+  padding: 28px;
+  display: grid;
+  place-items: center;
+}
+
+.card {
+  width: min(100%, 440px);
+  min-height: 590px;
+  padding: 58px 38px 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 30px;
+  background: linear-gradient(155deg, rgba(23, 22, 21, 0.98), rgba(11, 11, 11, 0.98));
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.55), 0 0 55px rgba(255, 51, 40, 0.055);
+  text-align: center;
+}
+
+.brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+h1 {
+  position: relative;
+  margin: 0;
+  padding: 0 0 15px;
+  display: flex;
+  font-family: Impact, "Arial Narrow", sans-serif;
+  font-size: clamp(54px, 13vw, 68px);
+  font-stretch: condensed;
+  font-weight: 400;
+  letter-spacing: -1.6px;
+  line-height: 1;
+}
+
+h1::after {
+  position: absolute;
+  right: 9%;
+  bottom: 3px;
+  left: 9%;
+  height: 2px;
+  background: linear-gradient(90deg, #ffd21b 0 38%, #ff2938 65% 100%);
+  box-shadow: 0 0 8px rgba(255, 198, 20, 0.72), 0 0 14px rgba(255, 41, 56, 0.55);
+  content: "";
+}
+
+.logo-my {
+  color: #ffd21b;
+  text-shadow: 0 0 5px rgba(255, 210, 27, 0.72), 0 0 19px rgba(255, 190, 0, 0.34);
+}
+
+.logo-room {
+  color: #ff3442;
+  text-shadow: 0 0 5px rgba(255, 52, 66, 0.75), 0 0 19px rgba(255, 35, 54, 0.38);
+}
+
+.address {
+  margin: 15px 0 0;
+  color: #aaa39a;
+  font-size: 14px;
+  letter-spacing: 0.1px;
+}
+
+.address span {
+  padding: 0 4px;
+  color: #ffc821;
+  text-shadow: 0 0 8px rgba(255, 200, 33, 0.6);
+}
+
+.address a {
+  color: inherit;
+  text-decoration-color: rgba(255, 255, 255, 0.27);
+  text-underline-offset: 3px;
+  transition: color 180ms ease, text-shadow 180ms ease;
+}
+
+.address a:hover {
+  color: #ffd21b;
+  text-shadow: 0 0 10px rgba(255, 210, 27, 0.45);
+}
+
+.actions {
+  width: 100%;
+  margin-top: 42px;
+  display: grid;
+  gap: 14px;
+}
+
+.action {
+  position: relative;
+  min-height: 66px;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: 1px solid transparent;
+  border-radius: 16px;
+  color: #fffaf1;
+  font-size: 15px;
+  font-weight: 650;
+  text-decoration: none;
+  transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease, filter 180ms ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.action:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.12);
+}
+
+.action:active {
+  transform: translateY(1px) scale(0.98);
+}
+
+.action:focus-visible {
+  outline: 2px solid #fff0a8;
+  outline-offset: 4px;
+}
+
+.action-review {
+  border-color: rgba(255, 207, 32, 0.5);
+  background: linear-gradient(110deg, #352b0c, #211b0d);
+  box-shadow: inset 0 0 18px rgba(255, 196, 0, 0.06), 0 0 15px rgba(255, 196, 0, 0.15);
+}
+
+.action-review:hover {
+  border-color: rgba(255, 215, 54, 0.9);
+  box-shadow: inset 0 0 20px rgba(255, 196, 0, 0.1), 0 0 23px rgba(255, 196, 0, 0.3);
+}
+
+.star {
+  color: #ffd21b;
+  font-size: 17px;
+  text-shadow: 0 0 9px rgba(255, 210, 27, 0.8);
+}
+
+.action-instagram {
+  border-color: rgba(255, 74, 120, 0.48);
+  background: linear-gradient(110deg, #29131b, #1d1116);
+  box-shadow: inset 0 0 18px rgba(255, 51, 112, 0.05), 0 0 15px rgba(255, 51, 112, 0.12);
+}
+
+.action-instagram:hover {
+  border-color: rgba(255, 105, 145, 0.9);
+  box-shadow: inset 0 0 20px rgba(255, 51, 112, 0.1), 0 0 23px rgba(255, 51, 112, 0.26);
+}
+
+.action-whatsapp {
+  border-color: rgba(91, 235, 143, 0.4);
+  background: linear-gradient(110deg, #10271a, #101c15);
+  box-shadow: inset 0 0 18px rgba(71, 231, 127, 0.05), 0 0 15px rgba(71, 231, 127, 0.12);
+}
+
+.action-whatsapp:hover {
+  border-color: rgba(112, 255, 163, 0.86);
+  box-shadow: inset 0 0 20px rgba(71, 231, 127, 0.1), 0 0 23px rgba(71, 231, 127, 0.25);
+}
+
+.action-icon {
+  position: absolute;
+  left: 17px;
+  width: 30px;
+  display: grid;
+  place-items: center;
+  line-height: 1;
+}
+
+.action-icon svg {
+  width: 23px;
+  height: 23px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
+}
+
+.action-icon .icon-dot {
+  fill: currentColor;
+  stroke: none;
+}
+
+.gis-icon {
+  color: #ffd21b;
+  font-size: 10px;
+  font-weight: 800;
+  white-space: nowrap;
+  text-shadow: 0 0 8px rgba(255, 210, 27, 0.62);
+}
+
+.instagram-icon {
+  color: #ff668f;
+  text-shadow: 0 0 10px rgba(255, 69, 122, 0.65);
+}
+
+.whatsapp-icon {
+  color: #70ee9c;
+  text-shadow: 0 0 9px rgba(71, 231, 127, 0.65);
+}
+
+.action-arrow {
+  position: absolute;
+  right: 20px;
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 17px;
+}
+
+.thanks {
+  margin: auto 0 0;
+  padding-top: 28px;
+  color: #817a72;
+  font-size: 12px;
+  letter-spacing: 0.2px;
+}
+
+@media (max-width: 600px) {
+  .page {
+    padding: 0;
+  }
+
+  .card {
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100svh;
+    padding: 30px 25px max(22px, env(safe-area-inset-bottom));
+    justify-content: center;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+  }
+
+  h1 {
+    font-size: clamp(52px, 16vw, 64px);
+  }
+
+  .address {
+    margin-top: 13px;
+    font-size: 13px;
+  }
+
+  .actions {
+    max-width: 400px;
+    margin-top: 36px;
+    gap: 12px;
+  }
+
+  .action {
+    min-height: 62px;
+    border-radius: 15px;
+  }
+
+  .thanks {
+    margin: 22px 0 0;
+    padding-top: 0;
+  }
+}
+
+@media (max-height: 620px) and (max-width: 600px) {
+  .card {
+    padding-top: 18px;
+    padding-bottom: max(14px, env(safe-area-inset-bottom));
+  }
+
+  h1 {
+    font-size: 48px;
+  }
+
+  .actions {
+    margin-top: 24px;
+    gap: 9px;
+  }
+
+  .action {
+    min-height: 54px;
+  }
+
+  .thanks {
+    margin-top: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
